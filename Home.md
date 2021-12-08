@@ -3,12 +3,3 @@ Natural Language Processing
 
 [ with creative introduction ]
 
-Members: 
--
--
--
--
--
--
--
-
