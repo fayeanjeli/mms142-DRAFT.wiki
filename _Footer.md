@@ -1,1 +1,1 @@
-Submitted by Group G | 2021
+A Group Project created by Group G for MMS 142 - Internet Technologies and Web Development | Academic Year 2021 - 2022
