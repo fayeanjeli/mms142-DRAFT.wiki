@@ -66,8 +66,7 @@ Khillar, S. (2020, July 15). _Alexa and Siri_. Difference Between.
 Kozuch, K. (2021, December 1). _The 30 best Alexa skills in 2021_. Tom’s Guide. 
    https://www.tomsguide.com/round-up/best-alexa-skills
 
-Lyons, R., & White, A. (2021, April 30). _What is Cortana? A guide to Microsoft's virtual assistant, _
-   _and how you can use it to improve your productivity_. Business Insider. 
+Lyons, R., & White, A. (2021, April 30). _What is Cortana? A guide to Microsoft's virtual assistant, and how you can use it to improve your productivity_. Business Insider. 
    https://www.businessinsider.com/what-is-cortana.
 
 Mixon, E., & Steele, C. (2018, March 22). _Siri_. SearchMobileComputing. 
