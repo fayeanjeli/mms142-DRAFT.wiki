@@ -27,7 +27,7 @@ Bolaños, X. (2021, September 29). _How Natural Language Processing with Machine
    Encora. 
    https://www.encora.com/insights/natural-language-processing-and-machine-learning
 
-Caughill, P. (2018, March 2). Voice Ordering Is The “Most Disruptive” Shopping Trend. _Futurism_. 
+Caughill, P. (2018, March 2). _Voice Ordering Is The “Most Disruptive” Shopping Trend. _Futurism__. 
    https://futurism.com/amazon-alexa-voice-ordering-disruptive
 
 Clover, J. (2021, October 7). _Siri: Everything You Need to Know_. MacRumors. 
