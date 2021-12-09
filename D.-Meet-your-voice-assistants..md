@@ -13,7 +13,7 @@ Lahat may ganyan.
 Analytics Insight (2019). _How Disruptive Technologies Like AI and NLP are Transforming Customer-Oriented Forecasting?_. 
    https://www.analyticsinsight.net/how-disruptive-technologies-like-ai-and-nlp-are-transforming-customer-oriented-forecasting/
 
-Answer Lab Research. (2018, January 30). Financial Brands Have Obstacles to Clear to Take Advantage of Voice Assistants.
+Answer Lab Research. (2018, January 30). _Financial Brands Have Obstacles to Clear to Take Advantage of Voice Assistants_.
    _Answer Lab_. 
    https://www.answerlab.com/insights/voice-interactions-pose-some-obstacles-offer-opportunity-for-financial-brands
 
