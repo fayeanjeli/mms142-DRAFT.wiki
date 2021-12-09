@@ -52,8 +52,7 @@ Griffin, K. (2021, February 12). _The Creator of Siri: “Make your prototype ma
 IBM Cloud Education. (2020, July 2). _What is Natural Language Processing?_. IBM.
    https://www.ibm.com/cloud/learn/natural-language-processing.
 
-Kapko, M. (2018, February 7)._ Cortana explained: How to use Microsoft's virtual assistant for _
-   _business_. Computerworld. 
+Kapko, M. (2018, February 7). _Cortana explained: How to use Microsoft's virtual assistant for business_. Computerworld. 
    https://www.computerworld.com/article/3252218/cortana-explained-why-microsofts-virtual-assistant-is-wired-for-business.html.
 
 Khemka, V. (2019). _Disruptive technologies, voice assistants_. Caribbean Telecommunications 
