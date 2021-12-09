@@ -81,11 +81,11 @@ Rotelli, D. (2019). _5 Disruptive Technology Examples in Intelligent Automation_
 Rutnik, M. (2021, October 6). _Google Assistant guide: Make the most of your virtual assistant_. Android Authority. 
    https://www.androidauthority.com/google-assistant-838138/.
    
-Stiehler, J. (2018, November 15). 3 Industries That Will Be Disrupted by Natural Language Processing. _IT Chronicles_. 
+Stiehler, J. (2018, November 15). _3 Industries That Will Be Disrupted by Natural Language Processing. _IT Chronicles__. 
    https://itchronicles.com/artificial-intelligence/3-industries-that-will-be-disrupted-by-natural-language-processing/
 
-Sullivan, D. (2017, March 14). _Your guide to using Google Assistant and the Google search app on Android & iPhone_. 
-   Search Engine Land. https://searchengineland.com/google-assistant-guide-270312.
+Sullivan, D. (2017, March 14). _Y_our guide to using Google Assistant and the Google search app on Android & iPhone_. _
+   _Search Engine Land_. https://searchengineland.com/google-assistant-guide-270312.
 
-TechRepublic Staff. (2021, May 19). _Google Assistant: A cheat sheet_. TechRepublic. 
+TechRepublic Staff. (2021, May 19). __Google Assistant: A cheat sheet__. TechRepublic. 
    https://www.techrepublic.com/article/google-assistant-the-smart-persons-guide/. 
