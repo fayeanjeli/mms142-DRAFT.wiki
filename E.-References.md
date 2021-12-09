@@ -1,4 +1,3 @@
-# References 
 Analytics Insight (2019). _How Disruptive Technologies Like AI and NLP are Transforming Customer-Oriented Forecasting?_. 
    https://www.analyticsinsight.net/how-disruptive-technologies-like-ai-and-nlp-are-transforming-customer-oriented-forecasting/
 
