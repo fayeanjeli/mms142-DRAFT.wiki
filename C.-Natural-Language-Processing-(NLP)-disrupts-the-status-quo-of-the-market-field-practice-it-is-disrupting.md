@@ -17,4 +17,7 @@ When shopping for products, companies take extra care to ensure that their produ
 As more businesses boom, the same goes with the customer demands. When there is an immense wave of customer queries, companies turn to automated chatbots to handle the inquiries. Chatbots are artificial intelligence (AI) programs that use natural language processing (NLP) to simulate a human conversation, utilizing texts, voice commands, or both through websites or messaging applications (Frankenfield, 2020). Due to popular and convenient demand, chatbots are now being used more often instead of humans.
 
 # Healthcare Industry
+
+![](https://lupusnewstoday.com/wp-content/uploads/2018/08/shutterstock_400002673-760x475@2x.jpg)
+
 Healthcare workers record various amounts of patients’ data. It is unavoidable that they may encounter lost records and illegible notes. This situation is where NLP comes in handy. NLP can examine hordes of records and distinguish relationships between the patient’s diagnosis and medications (Stiehler, 2018). With that, NLP shows a multifunctional nature that consumes less time and increases comfort, convenience, and accuracy.
