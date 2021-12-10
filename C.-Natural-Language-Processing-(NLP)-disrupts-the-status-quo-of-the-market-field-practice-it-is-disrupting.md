@@ -15,6 +15,9 @@ Still, because of the features of NLP in managing challenging tasks smoothly and
 # Marketing Industry
 
 ![](https://thumbor.forbes.com/thumbor/960x0/https%3A%2F%2Fspecials-images.forbesimg.com%2Fdam%2Fimageserve%2F1127256868%2F960x0.jpg%3Ffit%3Dscale)
+![](https://cdn.dribbble.com/users/1380522/screenshots/4159172/e804c647157099.59b5543ccdefe.gif)
+![](https://i.pinimg.com/originals/61/44/2f/61442f2241fc5abce9a83f053b0b904a.gif)
+![](https://c.tenor.com/OiB1gkwl37wAAAAC/digital-marketing-noida-seo.gif)
 
 When shopping for products, companies take extra care to ensure that their products are visually appealing with their brand logo attached. These days, customers need only to look at pixels of their preferred products due to the advent of online shopping. Amazon utilizes NLP to analyze a customer’s behavior. It happens through browsing history, wish lists, and purchase history; to provide better customer satisfaction and experience (Durairaj, 2020). Even buying online can be done with the help of a voice assistant. There is also the advent of voice commerce which utilizes voice commands to purchase goods online. (Caughill, 2018). 
 
@@ -23,5 +26,7 @@ As more businesses boom, the same goes with the customer demands. When there is 
 # Healthcare Industry
 
 ![](https://lupusnewstoday.com/wp-content/uploads/2018/08/shutterstock_400002673-760x475@2x.jpg)
-
+![](https://i.pinimg.com/originals/0b/9a/56/0b9a569deef6839153414ac47cc4e442.gif)
+![](https://i.pinimg.com/originals/d4/55/e3/d455e3be112235e6f70ce41be9ffd6d2.gif)
+![](https://mir-s3-cdn-cf.behance.net/project_modules/disp/8b1ff273013043.5bfbd9beefa90.gif)
 Healthcare workers record various amounts of patients’ data. It is unavoidable that they may encounter lost records and illegible notes. This situation is where NLP comes in handy. NLP can examine hordes of records and distinguish relationships between the patient’s diagnosis and medications (Stiehler, 2018). With that, NLP shows a multifunctional nature that consumes less time and increases comfort, convenience, and accuracy.
