@@ -26,6 +26,7 @@ It is a virtual voice assistant introduced in 2016 during Google’s I/O confere
 ## Microsoft's Cortana
 
 ![](https://pbs.twimg.com/media/EPFSXY_WsAApSpZ.png)
+![](https://cdn.dribbble.com/users/372341/screenshots/1572594/cortana.gif)
 
 Microsoft also released a virtual voice assistant called **Cortana**. Initially, it was intended to be used in Windows Phone in 2014 but integrated later with Windows 10 PCs in 2015 (Lyons & White, 2021). Like any virtual assistant, Cortana helps its users in various ways. For instance, in organizing and managing their engagements daily by interpreting text or voice inputs. However, it receives less attention versus its rival virtual voice assistants from Apple and Google. Cortana offers the same general services one would expect from a voice assistant, and according to Kapko (2018), Cortana could even be a substantial assistant for business-related matters of users. It also boasts integration with Windows and Office. It could help assist its users when working on apps including, but not limited to, Office 365, Outlook, Gmail, and LinkedIn.
 
