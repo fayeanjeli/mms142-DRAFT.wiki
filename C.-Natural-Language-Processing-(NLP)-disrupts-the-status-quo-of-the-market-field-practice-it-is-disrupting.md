@@ -12,7 +12,6 @@ Still, because of the features of NLP in managing challenging tasks smoothly and
 
 # Marketing Industry
 
-![](https://thumbor.forbes.com/thumbor/960x0/https%3A%2F%2Fspecials-images.forbesimg.com%2Fdam%2Fimageserve%2F1127256868%2F960x0.jpg%3Ffit%3Dscale)
 ![](https://cdn.dribbble.com/users/1380522/screenshots/4159172/e804c647157099.59b5543ccdefe.gif)
 ![](https://i.pinimg.com/originals/61/44/2f/61442f2241fc5abce9a83f053b0b904a.gif)
 ![](https://c.tenor.com/OiB1gkwl37wAAAAC/digital-marketing-noida-seo.gif)
