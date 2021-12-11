@@ -17,15 +17,13 @@ Another example of a virtual assistant is called **Amazon Alexa**. Its features 
 
 ## Google Assistant 
 
-![](https://images.idgesg.net/images/article/2019/05/google-assistant-platform-100797699-large.jpg?auto=webp&quality=85,70)
 ![](https://thumbs.gfycat.com/AnimatedThornyEasternnewt-max-1mb.gif)
 
 It is a virtual voice assistant introduced in 2016 during Google’s I/O conference held in California (TechRepublic Staff, 2021). It also functions like Apple’s Siri when it comes to voice commands. However, **Google Assistant** can handle more requests and queries from its users since they linked it to Google Search, which holds many resources (Sullivan, 2017). It allows for task completion, search assistance, and it is also capable of keeping up with the conversation. According to Rutnik (2021), Google Assistant is already built-in in most gadgets, and it may also connect to other smart home devices, including lamps and security cameras. While this voice assistant usually deals with general tasks, one may also use its services for entertainment purposes.
 
 ## Microsoft's Cortana
 
-![](https://pbs.twimg.com/media/EPFSXY_WsAApSpZ.png)
-![](https://cdn.dribbble.com/users/372341/screenshots/1572594/cortana.gif)
+![](https://i.pinimg.com/originals/48/5a/e4/485ae4f5830bbef55b87a8e8f5b69f61.gif)
 
 Microsoft also released a virtual voice assistant called **Cortana**. Initially, it was intended to be used in Windows Phone in 2014 but integrated later with Windows 10 PCs in 2015 (Lyons & White, 2021). Like any virtual assistant, Cortana helps its users in various ways. For instance, in organizing and managing their engagements daily by interpreting text or voice inputs. However, it receives less attention versus its rival virtual voice assistants from Apple and Google. Cortana offers the same general services one would expect from a voice assistant, and according to Kapko (2018), Cortana could even be a substantial assistant for business-related matters of users. It also boasts integration with Windows and Office. It could help assist its users when working on apps including, but not limited to, Office 365, Outlook, Gmail, and LinkedIn.
 
