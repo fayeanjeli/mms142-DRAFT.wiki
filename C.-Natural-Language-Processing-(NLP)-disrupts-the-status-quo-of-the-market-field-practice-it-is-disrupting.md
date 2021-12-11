@@ -20,6 +20,7 @@ As more businesses boom, the same goes with the customer demands. When there is 
 
 # Healthcare Industry
 
-![](https://mir-s3-cdn-cf.behance.net/project_modules/disp/8b1ff273013043.5bfbd9beefa90.gif)
+![](https://i.pinimg.com/originals/0b/9a/56/0b9a569deef6839153414ac47cc4e442.gif)
+![](https://i.pinimg.com/originals/d4/55/e3/d455e3be112235e6f70ce41be9ffd6d2.gif)
 
 Healthcare workers record various amounts of patients’ data. It is unavoidable that they may encounter lost records and illegible notes. This situation is where NLP comes in handy. NLP can examine hordes of records and distinguish relationships between the patient’s diagnosis and medications (Stiehler, 2018). With that, NLP shows a multifunctional nature that consumes less time and increases comfort, convenience, and accuracy.
