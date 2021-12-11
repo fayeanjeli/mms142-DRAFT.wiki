@@ -2,11 +2,9 @@ As people get accustomed to using technology in everyday life, researchers and s
 
 # Financial Industry
 
-![](https://media2.giphy.com/media/V8wboKUinkJw2nouMF/giphy.gif?cid=790b76114ca4782fabb93c2ea3328394a68c1b64db794463&rid=giphy.gif&ct=g) 
-![](https://cdn.dribbble.com/users/56371/screenshots/3332401/media/7dedabcdf0711d6dbc8b25c733594443.gif)
+
 ![](https://www8.gsb.columbia.edu/articles/sites/articles/files/styles/article_standard/public/article_detailedimage/img-saving_0.gif?itok=r-0uPNuk)
-![](https://cdn.dribbble.com/users/1221795/screenshots/2850723/media/a6b6ee726843fccfe945600abd5e7096.gif)
-![](https://discovertemplate.com/wp-content/uploads/2020/11/DT_G55_Finance-Animated-GIF-Icon-Pack-2.gif)
+
 
 The financial field is (heavily) influenced by digital banking technology. We know the financial system’s sensitive nature. With that, users will be hesitant to engage in the deposit and withdrawal of money. Individuals express their concerns about voice assistants. They are inside a home, a shared space, and talking about authentication methods may pose risks (Answer Lab Research, 2018). 
 
