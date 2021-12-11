@@ -12,9 +12,6 @@ Still, because of the features of NLP in managing challenging tasks smoothly and
 
 # Marketing Industry
 
-![](https://cdn.dribbble.com/users/1380522/screenshots/4159172/e804c647157099.59b5543ccdefe.gif)
-![](https://i.pinimg.com/originals/61/44/2f/61442f2241fc5abce9a83f053b0b904a.gif)
-![](https://c.tenor.com/OiB1gkwl37wAAAAC/digital-marketing-noida-seo.gif)
 ![](https://gifimage.net/wp-content/uploads/2017/10/marketing-gif-9.gif)
 
 When shopping for products, companies take extra care to ensure that their products are visually appealing with their brand logo attached. These days, customers need only to look at pixels of their preferred products due to the advent of online shopping. Amazon utilizes NLP to analyze a customer’s behavior. It happens through browsing history, wish lists, and purchase history; to provide better customer satisfaction and experience (Durairaj, 2020). Even buying online can be done with the help of a voice assistant. There is also the advent of voice commerce which utilizes voice commands to purchase goods online. (Caughill, 2018). 
